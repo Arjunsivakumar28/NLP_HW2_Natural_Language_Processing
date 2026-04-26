@@ -1,0 +1,4 @@
+.venv/
+jupyter/runs
+jupyter/outputs
+jupyter/cache_dir

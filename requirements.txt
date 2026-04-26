@@ -1,0 +1,18 @@
+--extra-index-url https://download.pytorch.org/whl/cu118
+torch
+torchvision
+torchaudio
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+spacy==3.7.5
+en_core_web_sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.7.1/en_core_web_sm-3.7.1-py3-none-any.whl
+jupyter
+notebook
+ipykernel
+tqdm
+transformers==4.30.2
+simpletransformers
+cerebras_cloud_sdk
